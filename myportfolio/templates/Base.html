@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>My Portfolio</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="{% static 'img/iichu.png' %}" rel="icon">
+  <link href="{% static 'img/apple-touch-icon.png' %}" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{% static 'css/main.css' %}" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+ <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="{% static 'img/ichuprofile.jpg' %}" alt="" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <!-- Uncomment the line below if you also wish to use an image logo -->
+      <!-- <img src="assets/img/logo.png" alt=""> -->
+      <h1 class="sitename">Ismath Ilyas</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <a href="https://github.com/ismath786"><i class="fa-brands fa-github"></i>
+        <a href="https://www.hackerrank.com/profile/ismathilyas786" target="_blank"><i class="fab fa-hackerrank"></i></a>
+        <a href="https://www.linkedin.com/in/ismath-ilyas"><i class="bi bi-linkedin"></i></a>
+
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
+          <li><a href="#skills"><i class="fab fa-python"></i><span>Skills</span></a></li>
+          <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
+          <li><a href="#projects"><i class="fa-brands fa-r-project"></i><span>Projects</span></a></li>
+          <li><a href="#certificates"><i class="fas fa-certificate"></i><span>Certificates</span></a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <img src="{% static 'img/ichuz.png' %}" alt="Hero image">
+
+      <div class="container" data-aos="zoom-out">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <h2>Ismath Ilyas</h2>
+            <p>I'm <span class="typed" data-typed-items="Django-FullStack Web-Developer,B.Tech(CS)Graduate">Developer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About</h2>
+        <p>Python-Django Full Stack Web Developer skilled in building responsive, user-friendly, and scalable web applications. Passionate about clean design, strong backend systems, and continuous learning to deliver impactful solutions.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4">
+            <img src="{% static 'img/ismath.jpg' %}" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-8 content">
+            <h2>Python-Django Full Stack Web Developer</h2>
+<p class="fst-italic py-3" style="text-align: justify;">Motivated Full-Stack Developer and B.Tech Computer Science graduate with 7 months of internship experience at Luminar Technolab. Skilled in Python, Django, React, and REST APIs, building responsive and scalable web applications. Passionate about solving real-world problems and contributing to software development teams.
+</p>
+
+            <div class="row">
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>8 May 1995</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.MyPortfoliopythonanywhere.com</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>8136970805</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Thrissur,Kerala</span></li>
+                </ul>
+              </div>
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>30</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Tech(CS)</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>ismathilyas786@gmail.com</span></li>
+
+                </ul>
+              </div>
+            </div>
+            <p class="py-3">
+              Through my internship and academic projects, I have built real-world applications such as an eCommerce site using Python & Django,Online Course Management System and Recipe Review System using Rest API and DjangoRestFramework. These experiences sharpened my problem-solving, teamwork, and debugging skills. I’m passionate about applying technology to solve real-world problems and eager to contribute to meaningful projects as I grow in my career.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Stats Section -->
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+        <p>Skilled in developing responsive web interfaces and full-stack applications, with strong version control practices using Git and GitHub</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row skills-content skills-animation">
+
+          <div class="col-lg-6">
+
+            <div class="progress">
+              <span class="skill"><span>HTML</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Python</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>React JS</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+          </div>
+
+          <div class="col-lg-6">
+
+            <div class="progress">
+              <span class="skill"><span>CSS</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Django Framework</span> <i class="val">86%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>DjangoRestFramework API</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Resume</h2>
+        <p>Computer Engineering graduate actively training in Python Full-Stack Development. Skilled in both front-end and back-end technologies,with hands-on experience developing real-time applications using Python & Django.Passionate about applying technology to solve real-world challenges and excited to take on new growth opportunities</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <h3 class="resume-title">Sumary</h3>
+
+           <div class="resume-item pb-0">
+                        <h4>Ismath Ilyas</h4>
+                        <p><em>Address</em></p>
+                        <ul>
+                            <li>Kottappurath(h),Lokamaleshwaram(p.o),Kodungallur</li>
+                            <li>Thrissur, 680664</li>
+                            <li>+91 8136 970 805</li>
+                            <li><a href="mailto:ismathilyas786@gmail.com" class="text-dark">ismathilyas786@gmail.com</a></li>
+                        </ul>
+                    </div><!-- Edn Resume Item -->
+
+            <h3 class="resume-title">Education</h3>
+            <div class="resume-item">
+              <h4>B.Tech, Computer Science Engineering</h4>
+              <h5>2013 - 2017</h5>
+              <p><em>NEFTU University</em></p>
+              <p>CGPA: 7.5 </p>
+            </div><!-- Edn Resume Item -->
+
+
+
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="resume-title">Internship Experience</h3>
+            <div class="resume-item">
+              <h4>Full-Stack Developer Intern</h4>
+              <h5>May 2025 – Nov 2025</h5>
+              <p><em>Luminar Technolab, Kochi, India</em></p>
+              <ul>
+                <li>Developed and deployed a full-stack web application using <b>Python, Django, React, and REST APIs</b></li>
+                  <li>Implemented <b>CRUD operations</b> and efficient <b>form handling</b> using Django forms and REST serializers.Implemented <b>CRUD operations</b> and efficient <b>form handling</b> using Django forms and REST serializers. </li>
+                  <li>Configured secure authentication and authorization with <b>JWT</b> and <b>Token Authentication</b>.</li>
+                <li>Integrated <b>MySQL</b> and <b>SQLite3</b> databases, optimizing backend performance.</li>
+                  <li>Deployed on <b>PythonAnywhere</b> for stable hosting and scalability.</li>
+                  <li> Collaborated in an <b>Agile team</b>, performing code reviews and version control to enhance efficiency.</li>
+              </ul>
+            </div><!-- Edn Resume Item -->
+<h3 class="resume-title">Projects</h3>
+           <div class="resume-item">
+  <h4>Full-Stack Online Course Registration System</h4>
+  <p><em><b>Tech:</b> Django, Python, JavaScript, Bootstrap, SQLite3, Razorpay, Email Integration</em></p>
+  <ul>
+    <li>Role-based authentication for <b>students/admins</b> with secure session management.</li>
+    <li>Course management and enrollment workflows with seat validation.</li>
+    <li>Integrated <b>Razorpay</b> and offline payment systems; automated confirmation emails.</li>
+    <li>Added dynamic admission window to enforce registration periods.</li>
+    <li>
+      <i class="far fa-hand-point-right"></i>
+      <a href="https://github.com/ismath786/Online-Course-Registration.git" class="text-dark">GitHub</a> |
+      <a href="https://internproject01ismath.pythonanywhere.com/" class="text-dark">Live Demo</a>
+    </li>
+  </ul>
+</div>
+<!-- Edn Resume Item -->
+              <div class="resume-item">
+              <h4>Full-Stack E-Commerce Web Application</h4>
+              <p><em><b>Tech:</b> Django, Python, JavaScript, Bootstrap, SQLite3, Razorpay</em></p>
+              <ul>
+                <li>Developed secure authentication (register/login) and checkout workflows using <b>Django</b>.</li>
+                <li>Built real-time stock validation, add-to-cart features, and online/offline payments via <b>Razorpay</b>.</li>
+                <li> Designed admin dashboard for CRUD operations on categories, products, and stock.</li>
+                  <li><i class="far fa-hand-point-right"></i>GitHub<a
+                                    href="https://github.com/ismath786/My-Ecommerce-Project.git"
+                                    class="text-dark">My-Ecommerce-Project</a> |
+      <a href="https://myprojectecommerce.pythonanywhere.com/" class="text-dark">Live Demo</a></li>
+              </ul>
+            </div>
+<div class="resume-item">
+  <h4>Full-Stack Recipe Management System</h4>
+  <p><em><b>Tech:</b>  Python, Django REST Framework, REST API, Token Authentication, ReactJS.</em></p>
+  <ul>
+    <li>Developed REST API backend using Django REST Framework (ModelViewSet + APIView for search) with token authentication.</li>
+    <li>Added review module linked to recipes with secure endpoints.</li>
+    <li>Built ReactJS frontend for recipe browsing, search & review submission.</li>
+    <li>Added dynamic admission window to enforce registration periods.</li>
+    <li>
+      <i class="far fa-hand-point-right"></i>
+      <a href="https://github.com/ismath786/Recipe-Mng-System.git" class="text-dark">GitHub</a>
+    </li>
+  </ul>
+</div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Resume Section -->
+<!-- Projects Section -->
+<section id="projects" class="projects section">
+
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Projects</h2>
+    <p>Some of my key projects demonstrating hands-on experience in Django Full-Stack web development, API integration, and responsive UI design.</p>
+  </div>
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row gy-4">
+
+      <!-- Project 1 -->
+      <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+        <div class="card">
+          <img src="{% static 'img/school.png' %}" class="card-img-top" alt="Online Course Registration System">
+          <div class="card-body">
+            <h5 class="card-title">Online Course Registration System</h5>
+            <p class="card-text">Full-stack Django web app with role-based authentication for students/admins, course management, and Razorpay payment integration.</p>
+            <a href="https://github.com/ismath786/Online-Course-Registration.git" target="_blank" class="btn btn-outline-dark btn-sm">GitHub</a>
+            <a href="https://internproject01ismath.pythonanywhere.com/" target="_blank" class="btn btn-outline-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+        <div class="card">
+          <img src="{% static 'img/ecommerce.png' %}" class="card-img-top" alt="E-Commerce Web Application">
+          <div class="card-body">
+            <h5 class="card-title">E-Commerce Web Application</h5>
+            <p class="card-text">Developed an e-commerce platform using Django with product listings, add-to-cart, and secure checkout using Razorpay demo integration.</p>
+            <a href="https://github.com/ismath786/My-Ecommerce-Project.git" target="_blank" class="btn btn-outline-dark btn-sm">GitHub</a>
+            <a href="https://myprojectecommerce.pythonanywhere.com/" target="_blank" class="btn btn-outline-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+        <div class="card">
+          <img src="{% static 'img/recipe.png' %}" height="320px" class="card-img-top" alt="Recipe Review API">
+          <div class="card-body">
+            <h5 class="card-title">Recipe Review System (API)</h5>
+            <p class="card-text">A REST API-based application using Django Rest Framework for managing recipes, reviews, and user authentication.</p>
+            <a href="https://github.com/ismath786/Recipe-Mng-System.git" target="_blank" class="btn btn-outline-dark btn-sm">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+<!-- /Projects Section -->
+
+    <!-- Services Section -->
+    <section id="certificates" class="services section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>Certificates</h2>
+            <p>The following certifications showcase my expertise in programming, web development, and software tools.
+                They reflect my ability to apply industry-relevant skills to real-world projects</p>
+        </div><!-- End Section Title -->
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+
+                <!-- End Service Item -->
+
+                <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card" style="width: 18rem;">
+                        <img src="{% static 'img/python.png' %}" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <p><em>Hacker Rank Python(Basic)</em></p>
+
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+                <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card" style="width: 18rem;">
+                        <img src="{% static 'sqlbasic.jpg' %}" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <p><em>Hacker Rank SQL(Basic)</em></p>
+
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+                 <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card" style="width: 18rem;">
+                        <img src="{% static 'img/sqladvanced.jpg' %}" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <p><em>Hacker Rank SQL(Advanced)</em></p>
+
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+               <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card" style="width: 18rem;">
+                        <img src="{% static 'img/restapi.jpg' %}" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <p><em>Hacker Rank Rest API(Intermediate)</em></p>
+
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+                <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card" style="width: 18rem;">
+                        <img src="{% static 'img/react.png' %}" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <p><em>Hacker Rank React(Basic)</em></p>
+
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+
+
+
+            </div>
+
+        </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Whether it's a project idea or feedback, I’m happy to talk</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>Kottappurath(H),Lokamaleshwaram Kodungallur,Thrissur(Dist),Kerala <b>Pincode:</b>680664</p>
+              </div>
+            </div><!-- End Info Item -->
+
+             <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                            <i class="bi bi-telephone flex-shrink-0"></i>
+                            <div>
+                                <h3>Call Me</h3>
+                                <a href="tel:+918136970805" class="text-dark">+91 8136970805</a>
+
+                            </div>
+                        </div><!-- End Info Item -->
+
+             <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                            <i class="bi bi-envelope flex-shrink-0"></i>
+                            <div>
+                                <h3>Email </h3>
+                                <p><a href="emailto:ismathilyas786@gmail.com" class="text-dark">ismathilyas786@gmail.com</a>
+                                </p>
+                            </div>
+                        </div><!-- End Info Item -->
+
+          </div>
+
+         <div class="col-lg-7">
+
+                    <form action="/contact/" method="post" data-aos="fade-up" data-aos-delay="200">
+                        {% csrf_token %}
+                        <div class="row gy-4">
+
+                            <!-- Name -->
+                            <div class="col-md-6">
+                                <label for="name-field" class="pb-2">Your Name</label>
+                                <input type="text" name="name" id="name-field" class="form-control" required>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="col-md-6">
+                                <label for="email-field" class="pb-2">Your Email</label>
+                                <input type="email" name="email" id="email-field" class="form-control" required>
+                            </div>
+
+                            <!-- Subject -->
+                            <div class="col-md-12">
+                                <label for="subject-field" class="pb-2">Subject</label>
+                                <input type="text" name="subject" id="subject-field" class="form-control" required>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="col-md-12">
+                                <label for="message-field" class="pb-2">Message</label>
+                                <textarea name="message" id="message-field" class="form-control" rows="6"
+                                          required></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="col-md-12 text-center">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div><!-- End Contact Form -->
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container">
+      <h3 class="sitename">Ismath Ilyas</h3>
+      <p></p>
+      <div class="social-links d-flex justify-content-center">
+
+        <a href="https://github.com/ismath786"><i class="fa-brands fa-github"></i>
+               <a href="https://www.hackerrank.com/profile/ismathilyas786" target="_blank">
+        <i class="fab fa-hackerrank"></i></a>
+              <a href="https://www.linkedin.com/in/ismath-ilyas"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="container">
+<!--        <div class="copyright">-->
+<!--          <span>Copyright</span> <strong class="px-1 sitename">Alex Smith</strong> <span>All Rights Reserved</span>-->
+        </div>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'vendor/typed.js/typed.umd.js' %}"></script>
+  <script src="{% static 'vendor/purecounter/purecounter_vanilla.js' %}"></script>
+  <script src="{% static 'vendor/waypoints/noframework.waypoints.js' %}"></script>
+  <script src="{% static 'vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+  <script src="{% static 'vendor/swiper/swiper-bundle.min.js' %}"></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'js/main.js' %}"></script>
+
+</body>
+
+</html>
